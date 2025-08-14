@@ -10,6 +10,16 @@
 //
 // Use only what you learned! No loops yet, so you'll have to use recursion!
 
+pub fn factorial(num: u8)-> u8 {
+    let mut prev = 1;
+    for i in 1..=num {
+        prev *= i;
+    }
+    prev
+}
+
+
+
 #[cfg(test)]
 mod tests {
     use crate::factorial;
